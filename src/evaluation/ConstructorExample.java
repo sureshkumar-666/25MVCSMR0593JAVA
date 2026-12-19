@@ -1,0 +1,26 @@
+package evaluation;
+
+
+class Bank {
+    int amount;
+
+    void deposit(int amount) {
+        this.amount = amount;
+    }
+
+    void checkBalance() {
+        System.out.println(amount);
+    }
+}
+
+public class ConstructorExample {
+    public static void main(String[] args) {
+
+        Bank obj =new Bank();
+        obj.deposit(10000);
+        obj.checkBalance();
+    }
+
+
+
+}
